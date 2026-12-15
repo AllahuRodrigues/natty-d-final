@@ -10,7 +10,7 @@
    check {text, go}      – a step you tick yourself
    time = clock time, min = minutes. */
 window.EXAM_DATE = new Date(2026, 11, 15, 14, 0);
-window.EXAM_WHERE = "Final · Tue Dec 15, 2:00 PM · 10 questions × 10 pts · check Canvas for the room";
+window.EXAM_WHERE = "Final · Tue Dec 15, 2:00–5:30 PM · O.C. Marsh Lecture Hall (Yale Science Building) · arrive by 1:45";
 window.TARGET = 95;
 /* What Prof. Long said on Ed (Dec 4-14), quoted or closely paraphrased from her answers. */
 window.FINAL_INFO = [
@@ -26,7 +26,7 @@ window.FINAL_INFO = [
 ];
 window.PLAN = [
   { date: "2026-12-15", label: "Final · Dec 15", title: "Final: tonight to 2 PM, 0 to 95",
-    why: "Learn everything once step by step, prove it on paper with Midterm 1 and two mock finals, fix every lost point, then recall only. You slept 8 hours, so tonight is study time; a 20-minute nap is fine if you fade. 11:30 AM–12:00 PM is blocked for your other work. Eat, and leave early for the 2 PM final.",
+    why: "Learn everything once step by step, prove it on paper with Midterm 1 and two mock finals, fix every lost point, then recall only. You slept 8 hours, so tonight is study time; a 20-minute nap is fine if you fade. 11:30 AM–12:00 PM is blocked for your other work. Eat, and arrive at O.C. Marsh Lecture Hall by 1:45 PM.",
     tasks: [
       { type: "skim", min: 120, text: "11:30 PM · Learn step by step, Part 1: Units 1–5 (energy, plates, earthquakes, volcanoes). Picture, small questions, exam answer. Rate honestly." },
       { type: "exam", min: 65, ids: ["m1"], text: "1:30 AM · The REAL Midterm 1 on paper, 50 min timed, then grade with the rubric" },
@@ -41,8 +41,9 @@ window.PLAN = [
       { type: "drill", min: 45, n: 30, text: "10:05 AM · Exam drill, 30 parts: outline out loud, check the rubric" },
       { type: "check", key: "f-block", min: 30, text: "11:30 AM · Your other work (blocked)" },
       { type: "exam", min: 75, ids: ["f2"], text: "12:00 PM · Mock Final 2 as an outline sprint: bullets only, 60 min, then the rubric" },
-      { type: "check", key: "f-cram", min: 20, go: ["#cram", "Cram sheet"], text: "1:15 PM · Eat lunch while reading the cram sheet; then leave for the 2:00 PM final" } ],
+      { type: "check", key: "f-cram", min: 20, go: ["#cram", "Cram sheet"], text: "1:15 PM · Eat lunch while reading the cram sheet; leave by 1:30 for O.C. Marsh Lecture Hall (arrive 1:45). Bring pencils and a simple calculator if you want one; no phone" } ],
     grind: [
+      { type: "exam", min: 60, ids: ["f3"], text: "If ahead: Mock Final 3 as an outline sprint (bullets only), then the rubric" },
       { type: "cards", min: 15, n: 25, text: "If ahead: 25 flashcards" } ] }
 ];
 window.BONUS = "Mock finals match the real format (10 × 10). Midterm 2 practice exams 11–20 are good extra practice for Part 2.";
