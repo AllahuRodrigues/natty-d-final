@@ -25,26 +25,25 @@ window.FINAL_INFO = [
   "<b>No curve.</b> Midterm medians were 94 and 88."
 ];
 window.PLAN = [
-  { date: "2026-12-15", label: "Final · Dec 15", title: "Final: tonight to 2 PM, 0 to 95",
-    why: "Learn everything once step by step, prove it on paper with Midterm 1 and two mock finals, fix every lost point, then recall only. You slept 8 hours, so tonight is study time; a 20-minute nap is fine if you fade. 11:30 AM–12:00 PM is blocked for your other work. Eat, and arrive at O.C. Marsh Lecture Hall by 1:45 PM.",
+  { date: "2026-12-15", label: "Final · Dec 15", title: "12:30 AM to 12:30 PM: 0 to 95",
+    why: "Learn each third of the course step by step, then prove it on paper right away. Every block is learn → test → fix, not read-everything-first. If you fade, nap 20 minutes. After 12:30 PM: lunch with the cram sheet, leave 1:30, be at O.C. Marsh Lecture Hall by 1:45.",
     tasks: [
-      { type: "skim", min: 120, text: "11:30 PM · Learn step by step, Part 1: Units 1–5 (energy, plates, earthquakes, volcanoes). Picture, small questions, exam answer. Rate honestly." },
-      { type: "exam", min: 65, ids: ["m1"], text: "1:30 AM · The REAL Midterm 1 on paper, 50 min timed, then grade with the rubric" },
-      { type: "check", key: "f-r1", min: 5, text: "Reset: stand up, water" },
-      { type: "skim", min: 150, text: "2:40 AM · Learn step by step, Part 2: Units 6–14 (climate → floods). This is where Midterm 2 lost points." },
-      { type: "check", key: "f-r2", min: 10, text: "Reset + snack" },
-      { type: "skim", min: 75, text: "5:20 AM · Learn step by step, Part 3: Units 15–19 (waves, tsunami, landslides, asteroids, Moon, extinctions, humans). Never tested yet." },
-      { type: "check", key: "f-math", min: 45, go: ["#math", "Math"], text: "6:35 AM · Math: every homework-style problem on paper, then check each step" },
-      { type: "exam", min: 120, ids: ["f1"], text: "7:20 AM · Mock Final 1 on paper, 100 min timed + 20 min grading" },
-      { type: "check", key: "f-eat", min: 25, text: "9:20 AM · Breakfast" },
-      { type: "check", key: "f-fix1", min: 20, go: ["#progress", "Progress: error log"], text: "9:45 AM · Error log: redo every lost rubric point from memory" },
-      { type: "drill", min: 45, n: 30, text: "10:05 AM · Exam drill, 30 parts: outline out loud, check the rubric" },
-      { type: "check", key: "f-block", min: 30, text: "11:30 AM · Your other work (blocked)" },
-      { type: "exam", min: 75, ids: ["f2"], text: "12:00 PM · Mock Final 2 as an outline sprint: bullets only, 60 min, then the rubric" },
-      { type: "check", key: "f-cram", min: 20, go: ["#cram", "Cram sheet"], text: "1:15 PM · Eat lunch while reading the cram sheet; leave by 1:30 for O.C. Marsh Lecture Hall (arrive 1:45). Bring pencils and a simple calculator if you want one; no phone" } ],
+      { type: "skim", min: 120, text: "12:30 AM · Learn step by step, Part 1: Units 1–5 (energy, plates, earthquakes, volcanoes). ~4 min a lesson: read Easy, cover, say the green bullets, draw the picture." },
+      { type: "exam", min: 60, ids: ["m1"], text: "2:30 AM · The REAL Midterm 1 on paper, 50 min timed, then grade with the rubric" },
+      { type: "skim", min: 150, text: "3:30 AM · Learn step by step, Part 2: Units 6–14 (climate → floods), where Midterm 2 lost points" },
+      { type: "check", key: "g-r1", min: 10, text: "6:00 AM · Reset: water, snack, stand up" },
+      { type: "skim", min: 80, text: "6:10 AM · Learn step by step, Part 3: Units 15–19 (waves, tsunami, landslides, asteroids, Moon, extinctions, humans)" },
+      { type: "check", key: "g-math", min: 45, go: ["#math", "Math"], text: "7:30 AM · Math on paper: warm-up and exam-level problems, then check each step" },
+      { type: "exam", min: 120, ids: ["f1"], text: "8:15 AM · Mock Final 1 on paper, 100 min timed + 20 min grading" },
+      { type: "check", key: "g-fix", min: 30, go: ["#progress", "Progress: error log"], text: "10:15 AM · Breakfast + error log: redo every lost rubric point from memory" },
+      { type: "exam", min: 45, ids: ["m2"], text: "10:45 AM · Midterm 1 Practice 2 in Study mode, answers hidden: say each answer, then reveal" },
+      { type: "exam", min: 50, ids: ["f2"], text: "11:30 AM · Mock Final 2 as an outline sprint: bullets only, 40 min, then the rubric" },
+      { type: "check", key: "g-mem", min: 10, go: ["#memorize", "Must memorize"], text: "12:20 PM · Must memorize, answers hidden. Then lunch with the cram sheet; leave 1:30 for O.C. Marsh (arrive 1:45)" } ],
     grind: [
-      { type: "exam", min: 60, ids: ["f3"], text: "If ahead: Mock Final 3 as an outline sprint (bullets only), then the rubric" },
-      { type: "cards", min: 15, n: 25, text: "If ahead: 25 flashcards" } ] }
+      { type: "exam", min: 60, ids: ["f3"], text: "If ahead: Mock Final 3 as an outline sprint" },
+      { type: "exam", min: 30, ids: ["m3", "m4"], text: "If ahead: Midterm 1 Practice 3 and 4 in Study mode" },
+      { type: "exam", min: 30, ids: ["e11"], text: "If ahead: Midterm 2 Practice Exam 11 in Study mode" },
+      { type: "cards", min: 15, n: 25, text: "Any spare minutes: 25 flashcards" } ] }
 ];
 window.BONUS = "Mock finals match the real format (10 × 10). Midterm 2 practice exams 11–20 are good extra practice for Part 2.";
 
